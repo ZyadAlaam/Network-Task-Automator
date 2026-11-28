@@ -1,0 +1,7 @@
+Pillow
+python-nmap
+PyDocX
+fpdf
+docx2pdf
+pywin32; sys_platform == "win32"
+matplotlib
